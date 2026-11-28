@@ -46821,7 +46821,7 @@
   "tags": [],
   "inherited": false,
   "order": 3432,
-  "views": "115"
+  "views": "123"
  },
  {
   "id": 3435,
@@ -46837,7 +46837,7 @@
   "tags": [],
   "inherited": false,
   "order": 3435,
-  "views": "90"
+  "views": "100"
  },
  {
   "id": 3436,
@@ -46857,7 +46857,7 @@
   ],
   "inherited": false,
   "order": 3436,
-  "views": "28"
+  "views": "32"
  },
  {
   "id": 3437,
@@ -46875,7 +46875,7 @@
   ],
   "inherited": false,
   "order": 3437,
-  "views": "22"
+  "views": "29"
  },
  {
   "id": 3438,
@@ -46893,7 +46893,7 @@
   ],
   "inherited": false,
   "order": 3438,
-  "views": "23"
+  "views": "30"
  },
  {
   "id": 3439,
@@ -46911,7 +46911,7 @@
   ],
   "inherited": false,
   "order": 3439,
-  "views": "29"
+  "views": "36"
  },
  {
   "id": 3440,
@@ -46929,7 +46929,7 @@
   ],
   "inherited": false,
   "order": 3440,
-  "views": "24"
+  "views": "31"
  },
  {
   "id": 3441,
@@ -46947,7 +46947,7 @@
   ],
   "inherited": false,
   "order": 3441,
-  "views": "24"
+  "views": "31"
  },
  {
   "id": 3442,
@@ -46965,7 +46965,7 @@
   ],
   "inherited": false,
   "order": 3442,
-  "views": "28"
+  "views": "35"
  },
  {
   "id": 3443,
@@ -46983,7 +46983,7 @@
   ],
   "inherited": false,
   "order": 3443,
-  "views": "34"
+  "views": "41"
  },
  {
   "id": 3444,
@@ -47001,7 +47001,7 @@
   ],
   "inherited": false,
   "order": 3444,
-  "views": "38"
+  "views": "44"
  },
  {
   "id": 3445,
@@ -47019,7 +47019,7 @@
   ],
   "inherited": false,
   "order": 3445,
-  "views": "40"
+  "views": "47"
  },
  {
   "id": 3447,
@@ -47041,7 +47041,7 @@
   ],
   "inherited": false,
   "order": 3447,
-  "views": "87"
+  "views": "96"
  },
  {
   "id": 3448,
@@ -47057,7 +47057,7 @@
   "tags": [],
   "inherited": false,
   "order": 3448,
-  "views": "31"
+  "views": "38"
  },
  {
   "id": 3449,
@@ -47077,7 +47077,7 @@
   ],
   "inherited": false,
   "order": 3449,
-  "views": "21"
+  "views": "31"
  },
  {
   "id": 3450,
@@ -47095,7 +47095,7 @@
   ],
   "inherited": false,
   "order": 3450,
-  "views": "14"
+  "views": "25"
  },
  {
   "id": 3451,
@@ -47113,6 +47113,22 @@
   ],
   "inherited": false,
   "order": 3451,
-  "views": "14"
+  "views": "24"
+ },
+ {
+  "id": 3452,
+  "url": "https://t.me/reyad_elganna/3452",
+  "date": "2026-11-28",
+  "type": "video",
+  "category": "الاقتصاد الإسلامي",
+  "series": "محاضرات في الاقتصاد الإسلامي",
+  "sub": null,
+  "ep": 2026,
+  "title": "نشرة أخبار الاقتصاد الإسلامي حول العالم ليوم السبت 28 نوفمبر 2026",
+  "topics": [],
+  "tags": [],
+  "inherited": false,
+  "order": 3452,
+  "views": "24"
  }
 ]
