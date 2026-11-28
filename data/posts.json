@@ -71021,7 +71021,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "123",
+  "views": "124",
   "reply_to": 3432,
   "forwarded_from": ""
  },
@@ -71041,7 +71041,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "100",
+  "views": "103",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71063,7 +71063,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "32",
+  "views": "33",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71085,7 +71085,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "29",
+  "views": "31",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71107,7 +71107,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "30",
+  "views": "33",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71129,7 +71129,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "36",
+  "views": "37",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71151,7 +71151,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "31",
+  "views": "33",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71173,7 +71173,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "31",
+  "views": "33",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71195,7 +71195,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "35",
+  "views": "37",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71217,7 +71217,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "41",
+  "views": "46",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71239,7 +71239,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "44",
+  "views": "48",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71261,7 +71261,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "47",
+  "views": "49",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71286,7 +71286,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "49",
+  "views": "51",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71311,7 +71311,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "96",
+  "views": "99",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71331,7 +71331,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "38",
+  "views": "40",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71353,7 +71353,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "31",
+  "views": "33",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71375,7 +71375,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "25",
+  "views": "30",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71397,7 +71397,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "24",
+  "views": "29",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71417,7 +71417,29 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "24",
+  "views": "43",
+  "reply_to": null,
+  "forwarded_from": ""
+ },
+ {
+  "id": 3453,
+  "url": "https://t.me/reyad_elganna/3453",
+  "date": "2026-11-28T12:32:58+00:00",
+  "text": "#اقتصاد_إسلامي\nشرح مقدمة في أصول علم الاقتصاد الإسلامي وفروعه(الشرح المرئي) .\nاللقاء الأول - خريطة دراسة الاقتصاد الإسلامي",
+  "links": [
+   "?q=%23%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A"
+  ],
+  "docs": [
+   {
+    "title": "VID-20261128-WA0046.mp4",
+    "extra": "7.8 MB",
+    "audio": false
+   }
+  ],
+  "voice": 0,
+  "photos": [],
+  "videos": 0,
+  "views": "13",
   "reply_to": null,
   "forwarded_from": ""
  }
