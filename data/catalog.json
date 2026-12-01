@@ -47192,7 +47192,7 @@
   ],
   "inherited": false,
   "order": 3455,
-  "views": "14"
+  "views": "19"
  },
  {
   "id": 3456,
@@ -47212,7 +47212,7 @@
   ],
   "inherited": false,
   "order": 3456,
-  "views": "13"
+  "views": "18"
  },
  {
   "id": 3457,
@@ -47232,7 +47232,7 @@
   ],
   "inherited": false,
   "order": 3457,
-  "views": "13"
+  "views": "17"
  },
  {
   "id": 3458,
@@ -47252,7 +47252,7 @@
   ],
   "inherited": false,
   "order": 3458,
-  "views": "12"
+  "views": "16"
  },
  {
   "id": 3459,
@@ -47272,7 +47272,7 @@
   ],
   "inherited": false,
   "order": 3459,
-  "views": "11"
+  "views": "15"
  },
  {
   "id": 3460,
@@ -47292,7 +47292,7 @@
   ],
   "inherited": false,
   "order": 3460,
-  "views": "12"
+  "views": "16"
  },
  {
   "id": 3461,
@@ -47312,7 +47312,7 @@
   ],
   "inherited": false,
   "order": 3461,
-  "views": "13"
+  "views": "17"
  },
  {
   "id": 3462,
@@ -47332,7 +47332,7 @@
   ],
   "inherited": false,
   "order": 3462,
-  "views": "14"
+  "views": "18"
  },
  {
   "id": 3463,
@@ -47352,7 +47352,7 @@
   ],
   "inherited": false,
   "order": 3463,
-  "views": "13"
+  "views": "15"
  },
  {
   "id": 3464,
@@ -47372,7 +47372,7 @@
   ],
   "inherited": false,
   "order": 3464,
-  "views": "8"
+  "views": "9"
  },
  {
   "id": 3465,
@@ -47392,7 +47392,7 @@
   ],
   "inherited": false,
   "order": 3465,
-  "views": "15"
+  "views": "18"
  },
  {
   "id": 3466,
@@ -47412,7 +47412,7 @@
   ],
   "inherited": false,
   "order": 3466,
-  "views": "12"
+  "views": "17"
  },
  {
   "id": 3467,
@@ -47432,7 +47432,7 @@
   ],
   "inherited": false,
   "order": 3467,
-  "views": "13"
+  "views": "18"
  },
  {
   "id": 3468,
@@ -47452,7 +47452,7 @@
   ],
   "inherited": false,
   "order": 3468,
-  "views": "14"
+  "views": "19"
  },
  {
   "id": 3469,
@@ -47472,7 +47472,7 @@
   ],
   "inherited": false,
   "order": 3469,
-  "views": "15"
+  "views": "20"
  },
  {
   "id": 3470,
@@ -47492,7 +47492,7 @@
   ],
   "inherited": false,
   "order": 3470,
-  "views": "16"
+  "views": "23"
  },
  {
   "id": 3471,
@@ -47512,6 +47512,48 @@
   ],
   "inherited": false,
   "order": 3471,
-  "views": "15"
+  "views": "22"
+ },
+ {
+  "id": 3473,
+  "url": "https://t.me/reyad_elganna/3473",
+  "date": "2026-11-30",
+  "type": "video",
+  "category": "الاقتصاد الإسلامي",
+  "series": "محاضرات في الاقتصاد الإسلامي",
+  "sub": null,
+  "ep": 2026,
+  "title": "نشرة أخبار الاقتصاد الإسلامي حول العالم ليوم الاثنين 30 نوفمبر",
+  "topics": [
+   "2026.",
+   "للمتابعة المستمرة عبر صفحة نبض الاقتصاد الإسلامي عبر فيسبوك",
+   "قناة رياض الجنة"
+  ],
+  "tags": [
+   "#s3",
+   "#اقتصاد_إسلامي"
+  ],
+  "inherited": false,
+  "order": 3473,
+  "views": "33"
+ },
+ {
+  "id": 3474,
+  "url": "https://t.me/reyad_elganna/3474",
+  "date": "2026-11-30",
+  "type": "video",
+  "category": "الاقتصاد الإسلامي",
+  "series": "استشارات اقتصادية",
+  "sub": null,
+  "ep": null,
+  "title": "نسبة التطهير في البنوك الإسلامية",
+  "topics": [],
+  "tags": [
+   "#استشارات_اقتصادية",
+   "#اقتصاد_إسلامي"
+  ],
+  "inherited": false,
+  "order": 3474,
+  "views": "9"
  }
 ]
