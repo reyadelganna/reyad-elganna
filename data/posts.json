@@ -71599,7 +71599,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "43",
+  "views": "44",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71621,7 +71621,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "56",
+  "views": "57",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71643,7 +71643,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "61",
+  "views": "62",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71665,7 +71665,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "53",
+  "views": "54",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71687,7 +71687,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "47",
+  "views": "48",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71709,7 +71709,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "40",
+  "views": "41",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71731,7 +71731,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "59",
+  "views": "61",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71753,7 +71753,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "60",
+  "views": "61",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71775,7 +71775,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "69",
+  "views": "70",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71797,7 +71797,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "67",
+  "views": "68",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71819,7 +71819,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "69",
+  "views": "70",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71841,7 +71841,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "78",
+  "views": "79",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71863,7 +71863,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "85",
+  "views": "86",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71879,7 +71879,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "83",
+  "views": "85",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71906,7 +71906,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "150",
+  "views": "153",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71930,7 +71930,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "106",
+  "views": "110",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71946,7 +71946,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "53",
+  "views": "61",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71971,7 +71971,23 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "112",
+  "views": "122",
+  "reply_to": null,
+  "forwarded_from": ""
+ },
+ {
+  "id": 3477,
+  "url": "https://t.me/reyad_elganna/3477",
+  "date": "2026-12-27T09:14:34+00:00",
+  "text": "https://www.facebook.com/share/v/1T4U783twV/",
+  "links": [
+   "https://www.facebook.com/share/v/1T4U783twV/"
+  ],
+  "docs": [],
+  "voice": 0,
+  "photos": [],
+  "videos": 0,
+  "views": "28",
   "reply_to": null,
   "forwarded_from": ""
  }
