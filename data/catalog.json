@@ -47332,7 +47332,7 @@
   ],
   "inherited": false,
   "order": 3462,
-  "views": "54"
+  "views": "56"
  },
  {
   "id": 3463,
@@ -47352,7 +47352,7 @@
   ],
   "inherited": false,
   "order": 3463,
-  "views": "49"
+  "views": "51"
  },
  {
   "id": 3464,
@@ -47372,7 +47372,7 @@
   ],
   "inherited": false,
   "order": 3464,
-  "views": "42"
+  "views": "45"
  },
  {
   "id": 3465,
@@ -47392,7 +47392,7 @@
   ],
   "inherited": false,
   "order": 3465,
-  "views": "61"
+  "views": "68"
  },
  {
   "id": 3466,
@@ -47412,7 +47412,7 @@
   ],
   "inherited": false,
   "order": 3466,
-  "views": "62"
+  "views": "66"
  },
  {
   "id": 3467,
@@ -47432,7 +47432,7 @@
   ],
   "inherited": false,
   "order": 3467,
-  "views": "71"
+  "views": "75"
  },
  {
   "id": 3468,
@@ -47452,7 +47452,7 @@
   ],
   "inherited": false,
   "order": 3468,
-  "views": "69"
+  "views": "72"
  },
  {
   "id": 3469,
@@ -47472,7 +47472,7 @@
   ],
   "inherited": false,
   "order": 3469,
-  "views": "71"
+  "views": "73"
  },
  {
   "id": 3470,
@@ -47492,7 +47492,7 @@
   ],
   "inherited": false,
   "order": 3470,
-  "views": "80"
+  "views": "83"
  },
  {
   "id": 3471,
@@ -47512,7 +47512,7 @@
   ],
   "inherited": false,
   "order": 3471,
-  "views": "87"
+  "views": "89"
  },
  {
   "id": 3473,
@@ -47535,7 +47535,7 @@
   ],
   "inherited": false,
   "order": 3473,
-  "views": "154"
+  "views": "159"
  },
  {
   "id": 3474,
@@ -47554,7 +47554,7 @@
   ],
   "inherited": false,
   "order": 3474,
-  "views": "111"
+  "views": "116"
  },
  {
   "id": 3476,
@@ -47576,6 +47576,64 @@
   ],
   "inherited": false,
   "order": 3476,
-  "views": "123"
+  "views": "133"
+ },
+ {
+  "id": 3478,
+  "url": "https://t.me/reyad_elganna/3478",
+  "date": "2026-12-27",
+  "type": "video",
+  "category": "الاقتصاد الإسلامي",
+  "series": "محاضرات في الاقتصاد الإسلامي",
+  "sub": null,
+  "ep": null,
+  "title": "محاضرات في الاقتصاد الإسلامي (تابع)",
+  "topics": [],
+  "tags": [],
+  "inherited": true,
+  "order": 3478,
+  "views": "14"
+ },
+ {
+  "id": 3482,
+  "url": "https://t.me/reyad_elganna/3482",
+  "date": "2026-12-27",
+  "type": "video",
+  "category": "الاقتصاد الإسلامي",
+  "series": "محاضرات في الاقتصاد الإسلامي",
+  "sub": null,
+  "ep": 2,
+  "title": "سلسلة شرح مقدمة في الاقتصاد الإسلامي والمالية المعاصرة (الشرح المرئي)",
+  "topics": [
+   "صيغ التمويل الإسلامية-2",
+   "عقد السلم والسلم الموازي"
+  ],
+  "tags": [
+   "#اقتصاد_إسلامي"
+  ],
+  "inherited": false,
+  "order": 3482,
+  "views": "7"
+ },
+ {
+  "id": 3483,
+  "url": "https://t.me/reyad_elganna/3483",
+  "date": "2026-12-27",
+  "type": "video",
+  "category": "الاقتصاد الإسلامي",
+  "series": "محاضرات في الاقتصاد الإسلامي",
+  "sub": null,
+  "ep": 3,
+  "title": "سلسلة شرح مقدمة في الاقتصاد الإسلامي والمالية المعاصرة (الشرح المرئي)",
+  "topics": [
+   "صيغ التمويل الإسلامية-3",
+   "عقد الاستصناع والاستصناع الموازي"
+  ],
+  "tags": [
+   "#اقتصاد_إسلامي"
+  ],
+  "inherited": false,
+  "order": 3483,
+  "views": "7"
  }
 ]

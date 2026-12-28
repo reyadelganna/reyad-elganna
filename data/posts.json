@@ -71665,7 +71665,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "54",
+  "views": "56",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71687,7 +71687,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "49",
+  "views": "51",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71709,7 +71709,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "42",
+  "views": "45",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71731,7 +71731,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "61",
+  "views": "68",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71753,7 +71753,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "62",
+  "views": "66",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71775,7 +71775,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "71",
+  "views": "75",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71797,7 +71797,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "69",
+  "views": "72",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71819,7 +71819,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "71",
+  "views": "73",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71841,7 +71841,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "80",
+  "views": "83",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71863,7 +71863,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "87",
+  "views": "89",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71879,7 +71879,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "86",
+  "views": "88",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71906,7 +71906,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "154",
+  "views": "159",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71930,7 +71930,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "111",
+  "views": "116",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71946,7 +71946,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "62",
+  "views": "67",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71971,7 +71971,7 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "123",
+  "views": "133",
   "reply_to": null,
   "forwarded_from": ""
  },
@@ -71987,7 +71987,87 @@
   "voice": 0,
   "photos": [],
   "videos": 0,
-  "views": "31",
+  "views": "41",
+  "reply_to": null,
+  "forwarded_from": ""
+ },
+ {
+  "id": 3478,
+  "url": "https://t.me/reyad_elganna/3478",
+  "date": "2026-12-27T20:51:07+00:00",
+  "text": "",
+  "links": [],
+  "docs": [
+   {
+    "title": "1_5010455400940571383.mp4",
+    "extra": "46.2 MB",
+    "audio": false
+   }
+  ],
+  "voice": 0,
+  "photos": [],
+  "videos": 0,
+  "views": "14",
+  "reply_to": null,
+  "forwarded_from": ""
+ },
+ {
+  "id": 3479,
+  "url": "https://t.me/reyad_elganna/3479",
+  "date": "2026-12-27T20:51:22+00:00",
+  "text": "#اقتصاد_إسلامي\nسلسلة شرح مقدمة في الاقتصاد الإسلامي والمالية المعاصرة (الشرح المرئي)\nصيغ التمويل الإسلامي-١\n المرابحة",
+  "links": [
+   "?q=%23%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A"
+  ],
+  "docs": [],
+  "voice": 0,
+  "photos": [],
+  "videos": 0,
+  "views": "14",
+  "reply_to": null,
+  "forwarded_from": ""
+ },
+ {
+  "id": 3482,
+  "url": "https://t.me/reyad_elganna/3482",
+  "date": "2026-12-27T21:45:20+00:00",
+  "text": "#اقتصاد_إسلامي\nسلسلة شرح مقدمة في الاقتصاد الإسلامي والمالية المعاصرة (الشرح المرئي)\nصيغ التمويل الإسلامية-٢\nعقد السلم والسلم الموازي",
+  "links": [
+   "?q=%23%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A"
+  ],
+  "docs": [
+   {
+    "title": "1_5010455400940571396.mp4",
+    "extra": "12.7 MB",
+    "audio": false
+   }
+  ],
+  "voice": 0,
+  "photos": [],
+  "videos": 0,
+  "views": "7",
+  "reply_to": null,
+  "forwarded_from": ""
+ },
+ {
+  "id": 3483,
+  "url": "https://t.me/reyad_elganna/3483",
+  "date": "2026-12-27T21:48:50+00:00",
+  "text": "#اقتصاد_إسلامي\nسلسلة شرح مقدمة في الاقتصاد الإسلامي والمالية المعاصرة (الشرح المرئي)\nصيغ التمويل الإسلامية-٣\nعقد الاستصناع والاستصناع الموازي",
+  "links": [
+   "?q=%23%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A"
+  ],
+  "docs": [
+   {
+    "title": "صيغ_التمويل_الإسلامية_الحلقة_الثالثة_عقد_الاستصناع_والاستصناع_الموازي.mp4",
+    "extra": "12.7 MB",
+    "audio": false
+   }
+  ],
+  "voice": 0,
+  "photos": [],
+  "videos": 0,
+  "views": "7",
   "reply_to": null,
   "forwarded_from": ""
  }
